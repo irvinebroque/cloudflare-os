@@ -2,13 +2,6 @@
 
 Single-page app for the Gadgets Workshop UI. Built with React, Kumo, and Vite.
 
-## Desktop installation
-
-Use Chrome or Edge's install icon or browser menu. In Safari on macOS Sonoma or
-later, choose **File → Add to Dock**. The app opens in its own window and needs an
-internet connection. For local installation, run `pnpm run-local` and open
-http://localhost:8787.
-
 ## Development
 
 ```sh
