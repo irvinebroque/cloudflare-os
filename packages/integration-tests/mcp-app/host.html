@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cloudflare OS · MCP App preview</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/host.css">
+  <script defer src="/host.js"></script>
+</head>
+<body>
+  <header><img src="/logo.svg" width="29" alt=""> Cloudflare OS <span>/</span> <span>MCP App preview</span><small>Local · Synthetic data</small></header>
+  <main>
+    <section>
+      <div class="question">
+        Compare October and November Day 7 retention by
+        <select aria-label="Breakdown" id="breakdown"><option>region</option><option>platform</option></select>
+        <button id="run" aria-label="Run Gadget" title="Run Gadget" disabled>↑</button>
+      </div>
+      <div class="status"><img src="/logo.svg" width="20" alt=""><span id="status" role="status">Connecting to Workshop…</span></div>
+      <div id="mount"></div>
+    </section>
+    <aside>
+      <div class="eyebrow">MCP tool results</div>
+      <h1>What the agent sees</h1>
+      <p>The chat receives a receipt. Only you can release the overall figures from the private report.</p>
+      <div id="trace"></div>
+      <button id="collect" disabled>Check for approved output ↗</button>
+      <p id="notice" role="status">Review the report first. The chat won’t know when you approve.</p>
+      <details><summary>How this preview works</summary>
+        <p>This page plays the role of a chat client. It calls a real MCP server and loads its App. No model runs here.</p>
+        <p>The report opens from a separate origin. Your browser blocks the chat page from reading its contents. Screen access is a separate risk.</p>
+      </details>
+    </aside>
+  </main>
+</body>
+</html>

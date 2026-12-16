@@ -7,6 +7,9 @@ toolkit those tests are built from. Part of `pnpm test`, so CI runs it like any 
 pnpm --filter @gadgets/integration-tests test:run
 ```
 
+Try the [MCP App preview](./mcp-app/README.md) to run a Gadget, review its private report in a
+cross-origin iframe, and release just two figures to the requesting session.
+
 ## The toolkit
 
 Three source-only modules, consumed both by the tests here and by per-vendor suites in repos that
