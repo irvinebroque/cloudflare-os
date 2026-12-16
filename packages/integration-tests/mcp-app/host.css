@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; color: #262522; background: #f8f8f6; }
+header, .question, .status { display: flex; align-items: center; gap: 12px; }
+header { padding: 16px 4%; background: white; border-bottom: 1px solid #e4e3de; font-weight: 630; }
+header span, p, details { font-weight: 400; color: #696865; }
+small { margin-left: auto; font-size: 12px; font-weight: 520; color: #655d50; background: #f6f3ee; border-radius: 16px; padding: 5px 12px; }
+main { max-width: 1190px; margin: 44px auto; padding: 0 26px; display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 40px; }
+.question { margin-left: auto; width: fit-content; background: #eeede9; border-radius: 20px 20px 4px 20px; padding: 13px 14px 13px 20px; gap: 8px; flex-wrap: wrap; }
+button, select { font: inherit; cursor: pointer; border: 0; border-radius: 8px; padding: 5px 8px; }
+select { background: white; color: inherit; }
+button { background: #242423; font-weight: 550; color: white; }
+button:hover { background: #444441; }
+button:disabled { opacity: .5; cursor: default; }
+#run { font-size: 19px; width: 31px; height: 31px; line-height: 1; border-radius: 50%; }
+.status { margin: 28px 0 15px; font-size: 14px; }
+#mount, aside { background: white; border: 1px solid #e2e1dd; border-radius: 16px; box-shadow: 0 3px 8px #32271605; overflow: hidden; }
+#mount { min-height: 522px; }
+iframe { display: block; width: 100%; height: 520px; border: none; }
+aside { padding: 25px; align-self: start; font-size: 13px; }
+.eyebrow { font: 600 11px ui-monospace, monospace; letter-spacing: .09em; text-transform: uppercase; color: #a04414; }
+h1 { margin: 6px 0 0; font-size: 21px; letter-spacing: -.6px; }
+p { margin: 8px 0 20px; }
+article { margin: 16px 0; }
+strong { font: 550 13px ui-monospace, monospace; }
+strong::before { content: '✓'; color: #187953; margin-right: 9px; }
+pre { padding: 12px; background: #f6f6f4; border-radius: 9px; font: 12px/1.5 ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere; margin: 6px 0; }
+#collect { width: 100%; padding: 11px; }
+details { border-top: 1px solid #e4e3de; padding-top: 15px; }
+summary { cursor: pointer; }
+@media(max-width: 920px) {
+  main { grid-template-columns: minmax(0, 1fr); max-width: 760px; margin: 24px auto; padding: 0 12px; gap: 16px; }
+  header { font-size: 13px; gap: 7px; }
+  small { font-size: 10px; padding: 4px 7px; }
+}
+@media(max-width: 475px) { header span { display: none; } }

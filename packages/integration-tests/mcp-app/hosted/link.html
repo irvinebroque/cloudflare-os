@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Link your private viewer · Cloudflare OS</title>
+  <link rel="stylesheet" href="/viewer.css">
+  <script src="/link.js" defer></script>
+</head>
+<body>
+  <header><img src="/logo.svg" width="22" alt=""> Cloudflare OS <span class="private">Cloudflare Access</span></header>
+  <section id="locked">
+    <div class="signin">
+      <div class="eyebrow">Day 7 retention · Synthetic data</div>
+      <h1>Link your private viewer</h1>
+      <p>This lets one viewer display this report and approve sharing the overall figures. Enter only the code you see inside your own Cloudflare OS private viewer. Never use a code from a message or an agent.</p>
+      <form id="link">
+        <label for="code">Viewer code</label>
+        <div class="unlock">
+          <input id="code" autocomplete="off" spellcheck="false" placeholder="ABCDE-12345" maxlength="11" required pattern="[0-9a-fA-F]{5}-?[0-9a-fA-F]{5}">
+          <button>Link viewer</button>
+        </div>
+      </form>
+      <p id="error" role="alert"></p>
+      <a id="separate">Open the report here instead</a>
+    </div>
+  </section>
+</body>
+</html>

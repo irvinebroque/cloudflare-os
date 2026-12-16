@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Private retention report</title>
+  <link rel="stylesheet" href="/viewer.css">
+  <script src="/viewer.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="/logo.svg" width="22" alt=""> Cloudflare OS
+    <span class="private"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="7" width="10" height="8" rx="2"/><path d="M5 7V4a3 3 0 0 1 6 0v3"/></svg>Private viewer</span>
+  </header>
+  <section id="locked">
+    <div class="signin">
+      <div class="eyebrow">BigQuery · Synthetic data</div>
+      <h1>Day 7 retention</h1>
+      <p>Enter your local viewer code here, never in chat. The server prints a command to read it when it starts.</p>
+      <label for="code">Viewer code</label>
+      <div class="unlock"><input type="password" autocomplete="off" id="code" required maxlength="128"><button id="open">View report</button></div>
+      <p id="error" role="alert"></p>
+    </div>
+  </section>
+  <section id="dashboard" hidden>
+    <div class="heading"><h1>Day 7 retention</h1><span id="change"></span></div>
+    <p>Share of new players who returned seven days later · Synthetic data</p>
+    <div class="stats"><div>October <b id="october"></b></div><div>November <b id="november"></b></div></div>
+    <div class="heading">
+      <h2 id="dimension"></h2>
+      <div class="switch"><button id="chart" aria-pressed="true">Chart</button><button id="table" aria-pressed="false">Table</button></div>
+    </div>
+    <div id="rows"></div>
+    <footer><button class="secondary" id="discard">Keep private</button><button id="review">Review what to share →</button></footer>
+  </section>
+  <section id="reviewer" hidden>
+    <div class="eyebrow">Approval required</div>
+    <h1>Share only the overall figures?</h1>
+    <p>Your agent can read and reuse these numbers. The breakdown and source rows stay in the private viewer.</p>
+    <h2>Destination</h2>
+    <div id="destination"></div>
+    <h2>Exact JSON output</h2>
+    <pre id="preview"></pre>
+    <p>Check that the session matches <code>create_gadget</code> in your chat before you approve.</p>
+    <footer><button class="secondary" id="back">Back</button><button id="approve">Approve and release</button></footer>
+  </section>
+  <section id="finished" role="status" hidden><h1 id="result"></h1><p id="description"></p></section>
+</body>
+</html>

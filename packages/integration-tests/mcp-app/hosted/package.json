@@ -1,0 +1,8 @@
+{
+  "name": "cfos-mcp-demo",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "wrangler": "^4.167.0"
+  }
+}
